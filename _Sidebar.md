@@ -4,3 +4,4 @@
 
 ### [`Shell32` class](Shell32-class)
 ### [`COM` class](COM-class)
+### [`User32` class](User32-class)
