@@ -15,7 +15,7 @@ You should verify that the path is valid before using it.
 An integer that specifies the index of the initial selection.
 
 #### `out string` iconPath
-If the user chooses a different resource in the dialog, contains the path of that file when the function returns; otherwise, it contains the path stored in [defIconPath](showPickIconDialog-function#defIconPath).
+If the user chooses a different resource in the dialog, contains the path of that file when the function returns; otherwise, it contains the path stored in [defIconPath](showPickIconDialog-function#string-defIconPath).
 
 #### `out int` iconIndex
 When this function returns successfully, receives the index of the icon that was selected.
