@@ -3,3 +3,4 @@
 - [All functions](All-functions)
 
 ### [`Shell32` class](Shell32-class)
+### [`COM` class](COM-class)
